@@ -249,6 +249,7 @@
       content: '';
       position: absolute;
       inset: 0;
+      pointer-events: none;
       background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
     }
     .hero-grid {
@@ -699,15 +700,18 @@
     .pricing { background: var(--green-pale); }
     .pricing-grid {
       display: grid;
-      grid-template-columns: repeat(3,1fr);
-      gap: 28px;
+      grid-template-columns: repeat(2,1fr);
+      gap: 42px;
       margin-top: 56px;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
     }
     .price-card {
       background: var(--white);
       border: 2px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 36px 28px;
+      padding: 32px 20px;
       position: relative;
       transition: transform .2s, box-shadow .2s;
     }
@@ -1057,7 +1061,7 @@
       .steps           { grid-template-columns: repeat(2,1fr); }
       .steps::before   { display: none; }
     }
-    @media (max-width: 768px) {
+    @media (max-width: 1000 {
       .hero-grid       { grid-template-columns: 1fr; }
       .hero-visual     { display: none; }
       .forms-grid      { grid-template-columns: 1fr; }
@@ -1093,7 +1097,6 @@
 
     <ul class="navbar-links">
       <li><a href="#features">Features</a></li>
-      <li><a href="#showcase">See It Live</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -1108,7 +1111,6 @@
   </div>
   <div class="mobile-menu" id="mobileMenu">
     <a href="#features" onclick="toggleMenu()">Features</a>
-    <a href="#showcase" onclick="toggleMenu()">See It Live</a>
     <a href="#pricing"  onclick="toggleMenu()">Pricing</a>
     <a href="#contact"  onclick="toggleMenu()">Contact</a>
     <a href="https://stdytime.lemonsqueezy.com/checkout/buy/52c14457-e0f6-43e5-83f1-008b8e2a58de" target="_blank" rel="noopener noreferrer">Visit Store →</a>
@@ -1136,7 +1138,7 @@
           <a href="#pricing" class="btn btn-gold btn-lg">
             ⚡ Get StdyTime
           </a>
-          <a href="#showcase" class="btn btn-lg" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff;">
+          <a href="#demo" class="btn btn-lg" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff;">
             See it in action →
           </a>
         </div>
@@ -1327,13 +1329,13 @@
       <div class="feature-card">
         <div class="feature-icon">🪑</div>
         <div class="feature-title">Live Seating &amp; Check-In</div>
-        <p class="feature-desc">See who's in the room in real time. Assign students to seats and track active class sessions with a beautiful visual classroom layout.</p>
+        <p class="feature-desc">See who's in the room in real time. Automatically seats students and track active class sessions with a beautiful visual classroom layout.</p>
       </div>
 
       <div class="feature-card">
         <div class="feature-icon">📅</div>
         <div class="feature-title">Center Calendar</div>
-        <p class="feature-desc">Weekly schedule view shows every student's session at a glance — color-coded by type (Early Learner, Primary Instruction, Virtual) for instant clarity.</p>
+        <p class="feature-desc">Weekly schedule view shows every student's session at a glance — color-coded by type (Assisted Learner, Monitored Learner, Independent Learner, Virtual) for instant clarity.</p>
       </div>
 
       <div class="feature-card">
@@ -1358,167 +1360,6 @@
   </div>
 </section>
 
-<!-- ╔══════════════════════════════════════════╗ -->
-<!-- ║        APP SHOWCASE / SCREENSHOTS        ║ -->
-<!-- ╚══════════════════════════════════════════╝ -->
-<section class="section showcase" id="showcase">
-  <div class="container">
-    <div class="section-label">See it in action</div>
-    <h2 class="section-title">Built for the way you actually work</h2>
-    <p class="section-sub">Explore the key views that make StdyTime the most complete after-school management platform available.</p>
-
-    <div class="showcase-tabs">
-      <button class="tab-btn active" onclick="switchTab(0)">🪑 Classroom View</button>
-      <button class="tab-btn" onclick="switchTab(1)">📅 Center Calendar</button>
-      <button class="tab-btn" onclick="switchTab(2)">📋 Student Roster</button>
-    </div>
-
-    <!-- Tab 0: Classroom -->
-    <div class="tab-panel active" id="tab-0">
-      <div class="showcase-frame">
-        <div class="showcase-topbar">
-          <div class="sb-dots"><span></span><span></span><span></span></div>
-          <div class="sb-url">stdytime.app / classroom</div>
-        </div>
-        <div class="showcase-content">
-          <div class="mock-nav">
-            <span class="mock-nav-brand">⏱ StdyTime</span>
-            <span style="font-size:.65rem;color:var(--gold);font-weight:700;">AFTER SCHOOL CENTER</span>
-            <div class="mock-nav-links">
-              <span>Students ▾</span>
-              <span>Library ▾</span>
-              <span>Reports ▾</span>
-            </div>
-          </div>
-          <div class="mock-body">
-            <div class="mock-sidebar">
-              <div class="mock-sidebar-title">Student Roster</div>
-              <div class="mock-sidebar-title" style="color:rgba(255,255,255,.45);font-weight:400;margin-top:-4px;margin-bottom:12px;">4 available</div>
-              <div class="mock-student-item">
-                <div class="mock-student-name">Student 1</div>
-                <div class="mock-student-sub">Math</div>
-              </div>
-              <div class="mock-student-item">
-                <div class="mock-student-name">student 2</div>
-                <div class="mock-student-sub">Reading</div>
-              </div>
-              <div class="mock-student-item">
-                <div class="mock-student-name">student 3</div>
-                <div class="mock-student-sub">Math, P</div>
-              </div>
-              <div class="mock-student-item">
-                <div class="mock-student-name">student 4</div>
-                <div class="mock-student-sub">Math</div>
-              </div>
-            </div>
-            <div class="mock-main">
-              <div style="font-size:.78rem;font-weight:700;color:var(--text-mid);margin-bottom:10px;">⚡ Active Students in Class (0 active)</div>
-              <div class="mock-seats">
-                <div class="mock-seat">Seat 1 Empty</div>
-                <div class="mock-seat">Seat 2 Empty</div>
-                <div class="mock-seat">Seat 3 Empty</div>
-                <div class="mock-seat">Seat 4 Empty</div>
-                <div class="mock-seat">Seat 5 Empty</div>
-                <div class="mock-seat">Seat 6 Empty</div>
-                <div class="mock-seat occupied">Student 1<br/><span style="font-size:.65rem;color:var(--text-light);">Math</span></div>
-                <div class="mock-seat">Seat 8 Empty</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Tab 1: Calendar -->
-    <div class="tab-panel" id="tab-1">
-      <div class="showcase-frame">
-        <div class="showcase-topbar">
-          <div class="sb-dots"><span></span><span></span><span></span></div>
-          <div class="sb-url">stdytime.app / calendar</div>
-        </div>
-        <div class="showcase-content">
-          <div style="font-size:.9rem;font-weight:800;color:var(--text-dark);margin-bottom:16px;">📅 Center Calendar</div>
-          <div class="mock-cal-grid">
-            <div class="cal-header">Time</div>
-            <div class="cal-header">Monday</div>
-            <div class="cal-header">Tuesday</div>
-            <div class="cal-header">Thursday</div>
-            <div class="cal-header">Friday</div>
-            <div class="cal-time">3:00 PM</div>
-            <div class="cal-cell"><div class="cal-event">student 3</div></div>
-            <div class="cal-cell"><div class="cal-event">student 2 <span style="font-size:.58rem;background:var(--cyan);color:#fff;padding:1px 4px;border-radius:3px;">PI</span></div></div>
-            <div class="cal-cell"><div class="cal-event">student 2 <span style="font-size:.58rem;background:var(--cyan);color:#fff;padding:1px 4px;border-radius:3px;">PI</span></div></div>
-            <div class="cal-cell"></div>
-            <div class="cal-time">5:30 PM</div>
-            <div class="cal-cell"><div class="cal-event gold-event">Student 1 <span style="font-size:.58rem;background:var(--gold);color:#3a2800;padding:1px 4px;border-radius:3px;">EL</span></div></div>
-            <div class="cal-cell"></div>
-            <div class="cal-cell"><div class="cal-event gold-event">Student 1 <span style="font-size:.58rem;background:var(--gold);color:#3a2800;padding:1px 4px;border-radius:3px;">EL</span></div><div class="cal-event">student 3</div></div>
-            <div class="cal-cell"></div>
-            <div class="cal-time">6:00 PM</div>
-            <div class="cal-cell"></div>
-            <div class="cal-cell"><div class="cal-event">student 4 <span style="font-size:.58rem;background:var(--cyan);color:#fff;padding:1px 4px;border-radius:3px;">PI</span></div></div>
-            <div class="cal-cell"><div class="cal-event">student 4 <span style="font-size:.58rem;background:var(--cyan);color:#fff;padding:1px 4px;border-radius:3px;">PI</span></div><div class="cal-event">student 3</div></div>
-            <div class="cal-cell"></div>
-          </div>
-          <div style="margin-top:16px;font-size:.72rem;color:var(--text-light);display:flex;gap:16px;flex-wrap:wrap;">
-            <span>S1 One Subject</span>
-            <span>S2 Two Subjects</span>
-            <span style="color:var(--gold);font-weight:700;">EL Early Learner</span>
-            <span style="color:var(--cyan-dark);font-weight:700;">PI Primary Instruction</span>
-            <span style="color:var(--green-dark);font-weight:700;">V Virtual</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Tab 2: Student Roster -->
-    <div class="tab-panel" id="tab-2">
-      <div class="showcase-frame">
-        <div class="showcase-topbar">
-          <div class="sb-dots"><span></span><span></span><span></span></div>
-          <div class="sb-url">stdytime.app / students</div>
-        </div>
-        <div class="showcase-content">
-          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;flex-wrap:wrap;gap:8px;">
-            <div style="font-size:.9rem;font-weight:800;color:var(--text-dark);">📋 Student Database</div>
-            <div style="display:flex;gap:8px;">
-              <span style="background:var(--green-main);color:#fff;font-size:.72rem;padding:5px 12px;border-radius:6px;font-weight:600;">+ Add Student</span>
-              <span style="background:var(--white);border:1px solid var(--border);font-size:.72rem;padding:5px 12px;border-radius:6px;font-weight:600;">Export CSV</span>
-            </div>
-          </div>
-          <table class="mock-table" style="font-size:.75rem;">
-            <thead>
-              <tr>
-                <th>ID</th><th>Name</th><th>Subject 1</th><th>Subject 2</th>
-                <th>Classification</th><th>Schedule 1</th><th>Email</th><th>Actions</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>107</td><td>Student 1</td><td>Math</td><td>—</td>
-                <td><span class="badge badge-assisted">Assisted</span></td>
-                <td>Mon 5:30 PM</td><td style="font-size:.68rem;">student@email.com</td>
-                <td><span style="color:var(--cyan-dark);font-weight:700;cursor:pointer;">Edit</span> &nbsp; <span style="color:#e53935;font-weight:700;cursor:pointer;">Del</span></td>
-              </tr>
-              <tr>
-                <td>106</td><td>student 2</td><td>Reading</td><td>—</td>
-                <td><span class="badge badge-monitored">Monitored</span></td>
-                <td>Thu 3:00 PM</td><td style="font-size:.68rem;">student@email.com</td>
-                <td><span style="color:var(--cyan-dark);font-weight:700;cursor:pointer;">Edit</span> &nbsp; <span style="color:#e53935;font-weight:700;cursor:pointer;">Del</span></td>
-              </tr>
-              <tr>
-                <td>108</td><td>student 3</td><td>Math</td><td>Reading</td>
-                <td><span class="badge" style="background:#e8eaf6;color:#3949ab;border:1px solid #7986cb;">Independent</span></td>
-                <td>Mon 3:00 PM</td><td style="font-size:.68rem;">student@email.com</td>
-                <td><span style="color:var(--cyan-dark);font-weight:700;cursor:pointer;">Edit</span> &nbsp; <span style="color:#e53935;font-weight:700;cursor:pointer;">Del</span></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- ╔══════════════════════════════════════════╗ -->
 <!-- ║           PRICING + DOWNLOAD             ║ -->
@@ -1532,18 +1373,17 @@
     <div class="pricing-grid">
 
       <div class="price-card featured">
-        <div class="price-badge">Most Popular</div>
-        <div class="price-tier">Per Month - one local machine</div>
+        <div class="price-tier">Per Month - one station </div>
         <div class="price-amount"><sup>$</sup>7.89</div>
         <div class="price-period">Save with annual subscription of $78.89</div>
         <ul class="price-features">
-          <li><div class="pf-check">✓</div> Everything in Starter</li>
-          <li><div class="pf-check">✓</div> Unlimited students</li>
-          <li><div class="pf-check">✓</div> Staff scheduling calendar</li>
+          <li><div class="pf-check">✓</div> Intended for small centers where only one local computer is used for both administrative tasks (e.g. add/delete students, print reports, etc.) and students badge scanning                             .</li>
+          <li><div class="pf-check">✓</div> All features included</li>
+          <li><div class="pf-check">✓</div> Student and Staff scheduling and tracking
           <li><div class="pf-check">✓</div> Library book and materials tracking</li>
           <li><div class="pf-check">✓</div> QR code student cards</li>
           <li><div class="pf-check">✓</div> PDF report generation</li>
-          <li><div class="pf-check">✓</div> Priority email support</li>
+          <li><div class="pf-check">✓</div> Parent email notification</li>
         </ul>
         <a href="https://stdytime.lemonsqueezy.com/checkout/buy/52c14457-e0f6-43e5-83f1-008b8e2a58de" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;justify-content:center;">
           Buy on Lemon Squeezy →
@@ -1551,57 +1391,22 @@
       </div>
 
       <div class="price-card featured">
-        <div class="price-tier">Per Month - two or more local machines</div>
+        <div class="price-tier">Per Month - two stations </div>
         <div class="price-amount"><sup>$</sup>12.64</div>
         <div class="price-period">Save with annual subscription of $126.40</div>
         <ul class="price-features">
-          <li><div class="pf-check">✓</div> Everything in Starter</li>
-          <li><div class="pf-check">✓</div> Unlimited students</li>
-          <li><div class="pf-check">✓</div> Staff scheduling calendar</li>
+          <li><div class="pf-check">✓</div> Intended for medium or larger centers where one computer is used for administrative tasks (e.g. add/delete students, print reports, etc.) and another local computer is used for monitoring students' time in class.</li>
+          <li><div class="pf-check">✓</div> All features included</li>
+          <li><div class="pf-check">✓</div> Student and Staff scheduling and tracking
           <li><div class="pf-check">✓</div> Library book and materials tracking</li>
           <li><div class="pf-check">✓</div> QR code student cards</li>
           <li><div class="pf-check">✓</div> PDF report generation</li>
-          <li><div class="pf-check">✓</div> Priority email support</li>
+          <li><div class="pf-check">✓</div> Parent email notification</li>
         </ul>
         <a href="https://stdytime.lemonsqueezy.com/checkout/buy/52c14457-e0f6-43e5-83f1-008b8e2a58de" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;justify-content:center;">
           Buy on Lemon Squeezy →
         </a>
       </div>
-
-    <!-- Download Product Placeholder -->
-    <div class="download-box">
-      <div>
-        <div class="download-coming">Coming Soon</div>
-        <div class="download-title">📥 StdyTime Desktop &amp; Offline Pack</div>
-        <p class="download-desc">
-          Take StdyTime offline. We're building a downloadable desktop companion app for Windows &amp; Mac — perfect for centers with limited connectivity. Sign up to be notified the moment it launches.
-        </p>
-        <div class="download-meta">
-          <div class="dm-item"><div class="dm-dot"></div> Windows &amp; macOS</div>
-          <div class="dm-item"><div class="dm-dot"></div> Offline-first</div>
-          <div class="dm-item"><div class="dm-dot"></div> Auto-sync when online</div>
-          <div class="dm-item"><div class="dm-dot"></div> Included with Pro plan</div>
-        </div>
-        <form id="notifyForm" onsubmit="handleNotify(event)" style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap;max-width:480px;">
-          <input type="email" placeholder="Enter your email" required
-                 style="flex:1;min-width:220px;background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.3);color:#fff;"
-                 id="notifyEmail" />
-          <button type="submit" class="btn btn-gold">Notify Me</button>
-        </form>
-        <div id="notifySuccess" class="success-msg" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3);color:#fff;">
-          ✓ You're on the list! We'll notify you at launch.
-        </div>
-      </div>
-      <div class="download-visual">
-        <div class="download-icon">🖥️</div>
-        <div class="download-coming">Placeholder</div>
-        <div class="download-product-name">StdyTime Desktop</div>
-        <div style="font-size:.78rem;color:rgba(255,255,255,.5);margin-bottom:20px;">v1.0 · Coming Q3 2026</div>
-        <button class="btn btn-outline" style="color:rgba(255,255,255,.5);border-color:rgba(255,255,255,.2);cursor:not-allowed;width:100%;justify-content:center;" disabled>
-          ⬇ Download — Coming Soon
-        </button>
-      </div>
-    </div>
 
   </div>
 </section>
@@ -1675,50 +1480,19 @@
           <p class="form-card-desc">General inquiries, support, or a live demo request — we're here to help.</p>
         </div>
 
-        <form id="contactForm" onsubmit="handleContact(event)" novalidate>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="cf-name">Full Name *</label>
-              <input type="text" id="cf-name" name="name" placeholder="Jane Smith" required autocomplete="name" />
-            </div>
-            <div class="form-group">
-              <label for="cf-email">Email Address *</label>
-              <input type="email" id="cf-email" name="email" placeholder="jane@yourcenter.com" required autocomplete="email" />
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="cf-org">Organization / Center Name</label>
-            <input type="text" id="cf-org" name="org" placeholder="Bright Futures Learning Center" autocomplete="organization" />
-          </div>
-
-          <div class="form-group">
-            <label for="cf-subject">Subject *</label>
-            <select id="cf-subject" name="subject" required>
-              <option value="" disabled selected>Select a topic…</option>
-              <option value="demo">Request a Demo</option>
-              <option value="support">Technical Support</option>
-              <option value="billing">Billing / Pricing</option>
-              <option value="feature">Feature Request</option>
-              <option value="partnership">Partnership Inquiry</option>
-              <option value="other">Other</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="cf-message">Message *</label>
-            <textarea id="cf-message" name="message" placeholder="Tell us how we can help…" required></textarea>
-          </div>
-
-          <p class="form-notice">We respect your privacy and will never share your information with third parties.</p>
-
-          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:16px;">
-            Send Message →
+        <p class="form-notice" style="font-size:.95rem; line-height:1.7; color:var(--text-mid); margin-top:6px;">
+          To contact our team, please send us an email and include a short note about your question, center name, and preferred follow-up details.
+        </p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px;">
+          <a href="mailto:support@stdytime.com?subject=StdyTime%20Inquiry" class="btn btn-primary" style="width:100%;justify-content:center;">
+            Email support@stdytime.com →
+          </a>
+          <button type="button" class="btn btn-outline" style="width:100%;justify-content:center;" onclick="copyEmailAddress('support@stdytime.com', 'supportCopyStatus')">
+            Copy Email Address
           </button>
-          <div class="success-msg" id="contactSuccess">
-            ✓ Message received! We'll be in touch within one business day.
-          </div>
-        </form>
+        </div>
+        <p class="form-notice" id="supportCopyStatus" role="status" aria-live="polite" style="margin-top:10px;display:none;color:var(--green-main);font-weight:600;">Copied to clipboard!</p>
+        <p class="form-notice" style="margin-top:14px;">We're trying our best to respond as soon as possible.</p>
       </div>
 
       <!-- ── Build With Us Form ── -->
@@ -1729,60 +1503,19 @@
           <p class="form-card-desc">Are you a developer, reseller, or EdTech company looking to integrate or white-label StdyTime? Let's collaborate.</p>
         </div>
 
-        <form id="buildForm" onsubmit="handleBuild(event)" novalidate>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="bf-name">Your Name *</label>
-              <input type="text" id="bf-name" name="name" placeholder="Alex Johnson" required autocomplete="name" />
-            </div>
-            <div class="form-group">
-              <label for="bf-email">Business Email *</label>
-              <input type="email" id="bf-email" name="email" placeholder="alex@company.com" required autocomplete="email" />
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="bf-company">Company / Project Name *</label>
-            <input type="text" id="bf-company" name="company" placeholder="Acme EdTech" required autocomplete="organization" />
-          </div>
-
-          <div class="form-group">
-            <label for="bf-role">Your Role</label>
-            <select id="bf-role" name="role">
-              <option value="" disabled selected>Select your role…</option>
-              <option value="developer">Developer / Engineer</option>
-              <option value="founder">Founder / CEO</option>
-              <option value="product">Product Manager</option>
-              <option value="reseller">Reseller / Distributor</option>
-              <option value="consultant">EdTech Consultant</option>
-              <option value="other">Other</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label>I'm interested in (select all that apply)</label>
-            <div class="checkbox-group" style="margin-top:8px;">
-              <label class="checkbox-item"><input type="checkbox" name="interest" value="api" /> API Integration</label>
-              <label class="checkbox-item"><input type="checkbox" name="interest" value="whitelabel" /> White-Label Licensing</label>
-              <label class="checkbox-item"><input type="checkbox" name="interest" value="plugin" /> Plugin / Extension</label>
-              <label class="checkbox-item"><input type="checkbox" name="interest" value="resell" /> Reseller Program</label>
-              <label class="checkbox-item"><input type="checkbox" name="interest" value="embed" /> Embed in LMS/SIS</label>
-              <label class="checkbox-item"><input type="checkbox" name="interest" value="custom" /> Custom Development</label>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="bf-desc">Describe Your Project *</label>
-            <textarea id="bf-desc" name="desc" placeholder="Tell us about your use case, timeline, and what you're hoping to build…" required></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-cyan" style="width:100%;justify-content:center;color:#fff;margin-top:16px;">
-            Start the Conversation →
+        <p class="form-notice" style="font-size:.95rem; line-height:1.7; color:var(--text-mid); margin-top:6px;">
+          Interested in integrations, white-label licensing, or partnership opportunities? Send us an email with your company, use case, and timeline.
+        </p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px;">
+          <a href="mailto:ask@stdytime.com?subject=Build%20With%20StdyTime%20Inquiry" class="btn btn-cyan" style="width:100%;justify-content:center;color:#fff;">
+            Email ask@stdytime.com →
+          </a>
+          <button type="button" class="btn btn-outline" style="width:100%;justify-content:center;" onclick="copyEmailAddress('ask@stdytime.com', 'askCopyStatus')">
+            Copy Email Address
           </button>
-          <div class="success-msg" id="buildSuccess">
-            ✓ Awesome! Our partnerships team will reach out within 2 business days.
-          </div>
-        </form>
+        </div>
+        <p class="form-notice" id="askCopyStatus" role="status" aria-live="polite" style="margin-top:10px;display:none;color:var(--green-main);font-weight:600;">Copied to clipboard!</p>
+        <p class="form-notice" style="margin-top:14px;">We're trying our best to respond as soon as possible.</p>
       </div>
 
     </div>
@@ -1871,7 +1604,7 @@
     </div>
 
     <div class="footer-bottom">
-      <div class="footer-copyright">© 2026 StdyTime. All rights reserved.</div>
+      <div class="footer-copyright">© 2026 StdyTime. All rights reserved. · v1.0.2</div>
       <div class="footer-legal">
         <a href="#">Privacy Policy</a>
         <a href="#">Terms of Service</a>
@@ -1920,6 +1653,36 @@
     e.preventDefault();
     document.getElementById('notifyForm').style.display = 'none';
     document.getElementById('notifySuccess').classList.add('show');
+  }
+
+  /* ── Copy email address ── */
+  async function copyEmailAddress(email, statusId) {
+    const statusEl = document.getElementById(statusId);
+    const showStatus = (text, color) => {
+      if (!statusEl) return;
+      statusEl.textContent = text;
+      statusEl.style.color = color;
+      statusEl.style.display = 'block';
+      setTimeout(() => {
+        statusEl.style.display = 'none';
+      }, 2200);
+    };
+
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(email);
+      } else {
+        const tempInput = document.createElement('input');
+        tempInput.value = email;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+      }
+      showStatus('Copied to clipboard!', 'var(--green-main)');
+    } catch (err) {
+      showStatus('Copy failed. Please copy manually.', '#b00020');
+    }
   }
 
   /* ── Smooth-scroll navbar links & close mobile menu ── */
