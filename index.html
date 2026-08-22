@@ -698,9 +698,26 @@
 
     /* ─── Pricing / Download ─────────────────────────────────── */
     .pricing { background: var(--green-pale); }
+    .platform-note {
+      margin-top: 24px;
+      max-width: 900px;
+      padding: 18px 22px;
+      background: var(--gold-light);
+      border: 2px solid var(--gold);
+      border-left: 6px solid var(--gold);
+      border-radius: var(--radius);
+      color: var(--text-dark);
+      font-size: 1rem;
+      line-height: 1.65;
+      box-shadow: var(--shadow-sm);
+    }
+    .platform-note strong {
+      color: #8a6000;
+      font-weight: 800;
+    }
     .pricing-grid {
       display: grid;
-      grid-template-columns: repeat(2,1fr);
+      grid-template-columns: 1fr;
       gap: 42px;
       margin-top: 56px;
       max-width: 900px;
@@ -1056,7 +1073,7 @@
     /* ─── Responsive ─────────────────────────────────────────── */
     @media (max-width: 1000px) {
       .features-grid   { grid-template-columns: repeat(2,1fr); }
-      .pricing-grid    { grid-template-columns: repeat(2,1fr); }
+      .pricing-grid    { grid-template-columns: 1fr; }
       .footer-grid     { grid-template-columns: 1fr 1fr; }
       .steps           { grid-template-columns: repeat(2,1fr); }
       .steps::before   { display: none; }
@@ -1369,35 +1386,20 @@
     <div class="section-label">Simple pricing</div>
     <h2 class="section-title">Free trial for 60 days</h2>
     <p class="section-sub">Cancel anytime during trial period</p>
+    <p class="platform-note">
+      <strong>Platform availability:</strong> StdyTime currently works only for Windows users. The macOS application is pending release; the release date will be announced.
+    </p>
 
     <div class="pricing-grid">
 
       <div class="price-card featured">
-        <div class="price-tier">Per Month - one station </div>
+        <div class="price-tier">Flat pricing · one or two stations</div>
         <div class="price-amount"><sup>$</sup>7.89</div>
-        <div class="price-period">Save with annual subscription of $78.89</div>
+        <div class="price-period">Flat monthly pricing · Save with annual subscription of $78.89</div>
         <ul class="price-features">
-          <li><div class="pf-check">✓</div> Intended for small centers where only one local computer is used for both administrative tasks (e.g. add/delete students, print reports, etc.) and students badge scanning                             .</li>
-          <li><div class="pf-check">✓</div> All features included</li>
-          <li><div class="pf-check">✓</div> Student and Staff scheduling and tracking
-          <li><div class="pf-check">✓</div> Library book and materials tracking</li>
-          <li><div class="pf-check">✓</div> QR code student cards</li>
-          <li><div class="pf-check">✓</div> PDF report generation</li>
-          <li><div class="pf-check">✓</div> Parent email notification</li>
-        </ul>
-        <a href="https://stdytime.lemonsqueezy.com/checkout/buy/21ef6441-1a0b-4f52-9105-d90754525acc" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;justify-content:center;">
-          Buy on Lemon Squeezy →
-        </a>
-      </div>
-
-      <div class="price-card featured">
-        <div class="price-tier">Per Month - two stations </div>
-        <div class="price-amount"><sup>$</sup>12.64</div>
-        <div class="price-period">Save with annual subscription of $126.40</div>
-        <ul class="price-features">
-          <li><div class="pf-check">✓</div> Intended for medium or larger centers where one computer is used for administrative tasks (e.g. add/delete students, print reports, etc.) and another local computer is used for monitoring students' time in class.</li>
-          <li><div class="pf-check">✓</div> All features included</li>
-          <li><div class="pf-check">✓</div> Student and Staff scheduling and tracking
+          <li><div class="pf-check">✓</div> Flat pricing with all features included</li>
+          <li><div class="pf-check">✓</div> Can be configured for one or two stations</li>
+          <li><div class="pf-check">✓</div> Student and Staff scheduling and tracking</li>
           <li><div class="pf-check">✓</div> Library book and materials tracking</li>
           <li><div class="pf-check">✓</div> QR code student cards</li>
           <li><div class="pf-check">✓</div> PDF report generation</li>
@@ -1604,7 +1606,7 @@
     </div>
 
     <div class="footer-bottom">
-      <div class="footer-copyright">© 2026 StdyTime. All rights reserved. · v1.0.5</div>
+      <div class="footer-copyright">© 2026 StdyTime. All rights reserved. · v1.0.7</div>
       <div class="footer-legal">
         <a href="#">Privacy Policy</a>
         <a href="#">Terms of Service</a>
