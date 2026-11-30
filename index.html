@@ -1152,7 +1152,7 @@
           library tracking, and staff coordination — all in one beautifully simple platform.
         </p>
         <div class="hero-actions">
-          <a href="https://github.com/pusoi27/stdytime_root_release/releases/download/StdyTime_root_release_012/stdytime_root_v01.00.012.zip" class="btn btn-gold btn-lg">
+          <a href="https://github.com/pusoi27/stdytime_root_release/releases/download/StdyTime_root_release_012/stdytime_root_v01.00.012.zip" class="btn btn-gold btn-lg" onclick="return confirmDownload()">
             ⚡ Download StdyTime
           </a>
           <a href="#demo" class="btn btn-lg" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff;">
@@ -1405,8 +1405,8 @@
           <li><div class="pf-check">✓</div> PDF report generation</li>
           <li><div class="pf-check">✓</div> Parent email notification</li>
         </ul>
-        <a href="https://stdytime.lemonsqueezy.com/checkout/buy/21ef6441-1a0b-4f52-9105-d90754525acc" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;justify-content:center;">
-          Buy on Lemon Squeezy →
+        <a href="https://github.com/pusoi27/stdytime_root_release/releases/download/StdyTime_root_release_012/stdytime_root_v01.00.012.zip" class="btn btn-primary" style="width:100%;justify-content:center;" onclick="return confirmDownload()">
+          Download StdyTime
         </a>
       </div>
 
@@ -1533,8 +1533,8 @@
       <h2 class="cta-title">Ready to transform your center?</h2>
       <p class="cta-sub">Join centers already using StdyTime to run smoother sessions, happier students, and less paperwork.</p>
       <div class="cta-actions">
-        <a href="https://stdytime.lemonsqueezy.com/checkout/buy/21ef6441-1a0b-4f52-9105-d90754525acc" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">
-          ⚡ Get StdyTime on Lemon Squeezy
+        <a href="https://github.com/pusoi27/stdytime_root_release/releases/download/StdyTime_root_release_012/stdytime_root_v01.00.012.zip" class="btn btn-gold btn-lg" onclick="return confirmDownload()">
+          ⚡ Download StdyTime
         </a>
         <a href="#contact" class="btn btn-lg" style="background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.3);color:#fff;">
           Request a Demo
@@ -1620,6 +1620,10 @@
 <!-- ║              JAVASCRIPT                  ║ -->
 <!-- ╚══════════════════════════════════════════╝ -->
 <script>
+  function confirmDownload() {
+    return confirm('Download StdyTime version 01.00.012 to your computer?');
+  }
+
   /* ── Mobile menu ── */
   function toggleMenu() {
     const m = document.getElementById('mobileMenu');
